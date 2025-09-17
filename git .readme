@@ -1,0 +1,18 @@
+git init 
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Yatin-x017/git-lecture.git
+git push -u origin main
+
+to add content if writing in the same repo 
+git add.   -for all
+or git add file name
+git commit -m "messgae"
+git push -u origin main
+
+#to copy or make branch
+git branch featuretype1(creating branch)
+git checkout featuretype1(change branch)
+git checkout -b (it will create branch and change to it)
+git checkout main(take to main)
